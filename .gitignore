@@ -1,0 +1,8 @@
+.venv/
+.uv-cache/
+.idea/
+__pycache__/
+.pytest_cache/
+data/
+runs/
+*.safetensors
