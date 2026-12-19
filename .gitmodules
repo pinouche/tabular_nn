@@ -1,0 +1,4 @@
+[submodule "improvements"]
+	path = improvements
+	url = git@github.com:pinouche/tabular_nn-improvements.git
+	branch = feature/improvements
